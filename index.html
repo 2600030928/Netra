@@ -1,0 +1,77 @@
+<html lang="en">
+    <head>
+
+    </head>
+    <body>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My website</title>
+    <link rel="stylesheet" href="style.css">
+
+    </link>
+    
+     <!-- Header portion of the page-->
+    <header class="top-header">
+        <div class="banner">
+            <!-- Logo-->
+            <div class="logo">
+                N
+            </div>
+            <div>
+                <h1> NETRA </h1>
+                <p>ROBOT MiSSION CONTROL</p>
+            </div>
+        </div>
+
+        <!-- Navigation bar-->
+        <nav class="navbar">
+            <a href="#">Dashboard</a>
+            <a href="#">Telemetry</a>
+            <a href="#">Fleet</a>
+            <a href="#">Alerts</a>
+            </nav>
+
+        <!-- System time-->
+        <div class="system-time">
+            
+            <div class="system-time">
+            <span class="online-dot"></span> 
+            <span>SYSTEM ONLINE</span> 
+            <strong id="clock">--:--:--</strong>
+        </div>
+
+        <div class="Dispatch-button">
+            <button>+DISPATCH MISSION</button>
+        </div>
+    </header>
+    <main class="page">
+        <section class ="kpi-grid">
+            <article class="kpi-card">
+                <span >ROVERS ONLINE</span>
+                <h2 id="online-count">6 / 6</h2>
+                <p>Active Rover Units</p>
+                </article>
+            <article class="kpi-card">
+                <span>AVERAGE BATTERY</span>
+                <h2 id="battery-level">78%</h2>
+                <p>Fleet Battery level</p>
+            </article>
+            <article class="kpi-card">
+                 <span>OPEN ALERTS</span>
+                <h2 id="alert-count">0<h2>
+                    <p>Requires attention</p>
+
+                </article>
+                <article class="kpi-card">
+                    <span>DISTANCE TODAY</span>
+                    <h2 id="distance-today">20 km</h2>
+                    <p>Total simulated distace</p>
+
+                </article>
+            
+        </section>
+    </main>
+    
+    <script src="script.js">  </script>
+</body>
+</html>
+       
