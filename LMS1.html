@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="University Student Activity Management Portal">
+    <title>Student Activity Portal</title>
+
+    <link rel="stylesheet" href="LMS.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Student Activity Management Portal</h1>
+    <p>Discover, Participate and Learn</p>
+
+    <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#events">Events</a>
+        <a href="#register">Register</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<main>
+
+    <section id="home">
+        <h2>Welcome Students</h2>
+        <p>Explore university events and participate in activities.</p>
+    </section>
+
+    <section id="events">
+        <h2>Upcoming Events</h2>
+
+        <article>
+            <h3>Technical Fest</h3>
+            <p>Date: 25 November 2026</p>
+            <p>Participate in coding competitions and technical workshops.</p>
+        </article>
+
+        <article>
+            <h3>Cultural Fest</h3>
+            <p>Date: 30 November 2026</p>
+            <p>Enjoy music, dance and cultural performances.</p>
+        </article>
+
+        <aside>
+            <h3>Important Notice</h3>
+            <p>Register for events before the last date.</p>
+        </aside>
+    </section>
+
+    <section id="register">
+        <h2>Student Registration Form</h2>
+
+        <form action="#" method="post">
+
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="roll">Roll Number:</label>
+            <input type="text" id="roll" name="roll" required>
+
+            <label for="department">Department:</label>
+            <select id="department" name="department" required>
+                <option value="">Select Department</option>
+                <option value="CSE">Computer Science</option>
+                <option value="ECE">Electronics</option>
+                <option value="EEE">Electrical</option>
+                <option value="ME">Mechanical</option>
+            </select>
+
+            <fieldset>
+                <legend>Gender</legend>
+
+                <input type="radio" id="male" name="gender" value="Male">
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Select Activities</legend>
+
+                <input type="checkbox" id="sports" name="activity" value="Sports">
+                <label for="sports">Sports</label>
+
+                <input type="checkbox" id="technical" name="activity" value="Technical">
+                <label for="technical">Technical Events</label>
+
+                <input type="checkbox" id="cultural" name="activity" value="Cultural">
+                <label for="cultural">Cultural Events</label>
+            </fieldset>
+
+            <label for="message">Additional Information:</label>
+            <textarea id="message" name="message" rows="4"></textarea>
+
+            <button type="submit">Register</button>
+
+        </form>
+    </section>
+
+    <section id="about">
+        <h2>About the Portal</h2>
+        <p>This portal helps students explore university activities and register for events.</p>
+    </section>
+
+</main>
+
+<footer>
+    <p> ©2026 University Student Activity Portal</p>
+</footer>
+
+</body>
+</html>
