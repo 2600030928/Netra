@@ -1,0 +1,28 @@
+3.	[
+4.	    {
+5.	        "name": "Spice Garden",
+6.	        "category": "South Indian",
+7.	        "location": "Vijayawada"
+8.	    },
+9.	    {
+10.	        "name": "Food Palace",
+11.	        "category": "North Indian",
+12.	        "location": "Hyderabad"
+13.	    },
+14.	    {
+15.	        "name": "Pizza Corner",
+16.	        "category": "Fast Food",
+17.	        "location": "Coimbatore"
+18.	    },
+19.	    {
+20.	        "name": "Tasty Bites",
+21.	        "category": "Chinese",
+22.	        "location": "Chennai"
+23.	    },
+24.	    {
+25.	        "name": "Green Leaf",
+26.	        "category": "Vegetarian",
+27.	        "location": "Madurai"
+28.	    }
+29.	]
+30.	
